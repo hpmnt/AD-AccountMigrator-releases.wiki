@@ -1,0 +1,66 @@
+# Release history
+
+Newest first. Versions before 0.2.0 were internal test builds.
+
+## 0.2.0 - December 12
+First public release.
+- **Updates itself from GitHub** (hpmnt/AD-AccountMigrator-releases): it looks for a new version at start-up and every
+  4 hours, downloads it in the background and installs it when you close the app. Settings > About shows the state,
+  with **Check now** and **Restart and update**; the automatic check can be turned off there.
+- **No built-in organisation settings.** A new install starts with a blank search base (= the whole domain the PC is
+  joined to), no email domain and no profile / home folder templates: set them in Settings. Settings saved by an
+  earlier version are kept.
+- Email page: users show **No domain set** until an email domain is chosen.
+- Demo mode uses a made-up domain (example.local, example.org).
+
+## 0.1.6 - December 12
+- **Fixed: users wrongly marked "Can't read".** 0.1.4 treated a missing userAccountControl as "this account can't be
+  read at all", but email and the other attributes were being read fine; only userAccountControl was hidden (usually
+  a Deny on "Read Account Restrictions"). Those users are now handled normally and shown as enabled.
+- **Write rights are checked per user instead:** AD's allowedAttributesEffective says which attributes the signed-in
+  account may change on each user. A user whose email / proxy addresses / profile path / home folder / drive can't be
+  changed shows **No rights** for that page and is left alone. If AD won't say, Apply tries and AD's answer shows.
+
+## 0.1.5 - December 12
+- **Pick the OUs to work on.** The OU button in the toolbar opens a tree with checkboxes: tick any mix of OUs (ticking
+  an OU ticks the OUs under it), or All OUs. Only users in the ticked OUs are shown, counted and changed. The choice
+  is remembered.
+- **Apply only changes the ticked users you can see** (OUs picked, search, filter). The confirmation names the OUs.
+- **Email domain per OU** (Settings > Email > Different domain for some OUs): an OU and the OUs under it get their
+  own domain. The "address already in use" check covers every domain used.
+
+## 0.1.4 - December 12
+- **Accounts the signed-in user can't read are never changed.** If AD returns no userAccountControl for a user (every
+  account has one), the signed-in account isn't allowed to read that user's attributes, so an email or path that
+  looks empty may not be. Those users show as **Can't read**, can't be ticked, and don't count toward duplicates.
+- OUs searched says how many accounts can't be read and how to fix it (run the app as an account with rights to them).
+
+## 0.1.3 - December 12
+- **Fixed: most users counted as disabled and hidden.** Whether an account is disabled is
+  now read from userAccountControl (the ACCOUNTDISABLE bit) instead of the AD module's Enabled value. An account
+  whose state can't be read is shown (and counted in OUs searched), never hidden.
+
+## 0.1.2 - December 12
+- **See which OUs were read:** every user shows the OU they're in, the toolbar has an OU filter (an OU includes the
+  OUs under it), and **OUs searched** (in the connection card) lists every OU and container under the search base
+  with enabled / disabled user counts.
+- AD's own count of user accounts is compared with what the app could read; a mismatch is flagged (usually an
+  account that isn't allowed to read some users).
+- Hidden disabled accounts are counted in the status bar ("+ 2 disabled hidden"), one click shows them.
+- Fixed: a search that found exactly one user showed none; lists from PowerShell 4.0 are read correctly.
+- The OU is in the CSV reports.
+
+## 0.1.1 - December 12
+- **Runs on Windows Server 2012 R2** (and still Windows 10 / 11 / Server 2016+). Built on Electron 22, the last version
+  that supports Windows 8.1 / Server 2012 R2; 0.1.0 (Electron 44) refused to start there.
+- Works with PowerShell 4.0, which 2012 R2 has unless WMF 5.1 was installed (the app and tools\Set-ADEmailFromName.ps1).
+
+## 0.1.0 - December 12
+First version.
+- **Email addresses:** firstname.lastname@example.org from each user's first and last name, with the same rules as
+  tools/Set-ADEmailFromName.ps1: duplicates in the batch, addresses already used anywhere in the domain (mail and proxy
+  addresses), users who already have a different address, optional proxy addresses (new primary SMTP:, old kept as alias).
+- **Profile & home folders:** roaming profile path, home folder and home drive for many users at once, from templates
+  with %username%. Home folders are created on the server and the user gets Full Control, like ADUC does.
+- Preview first (the dry run), tick who to change, Apply. A CSV report is saved after every Apply.
+- Settings: search base, domain controller, email domain, reports folder.
