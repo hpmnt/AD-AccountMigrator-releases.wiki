@@ -23,7 +23,7 @@ The app checks for the module when it starts and shows these steps if it's missi
 ## Install
 
 1. Download **AD-Account-Migrator-Setup-<version>.exe** from the [latest release](https://github.com/hpmnt/AD-AccountMigrator-releases/releases/latest).
-2. Run it. You can choose the folder; it installs for your Windows user and doesn't need administrator rights.
+2. Run it and accept the [license agreement](https://github.com/hpmnt/AD-AccountMigrator-releases/blob/main/LICENSE.txt). You can choose the folder; it installs for your Windows user and doesn't need administrator rights.
 3. Start **AD Account Migrator** from the Start menu or the desktop.
 
 Windows SmartScreen may warn that the installer isn't commonly downloaded. Click **More info › Run anyway**.

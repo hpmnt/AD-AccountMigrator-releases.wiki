@@ -22,7 +22,7 @@ Settings are saved in `%APPDATA%\AD Account Migrator\settings.json` for your Win
 
 ## About
 
-The version, the signed-in account, the domain and DC, the PowerShell version, and **Updates**:
+The version, the [license agreement](https://github.com/hpmnt/AD-AccountMigrator-releases/blob/main/LICENSE.txt) and third-party notices, the signed-in account, the domain and DC, the PowerShell version, and **Updates**:
 
 - **Check now** and, once a new version has downloaded, **Restart and update**.
 - **Look for new versions automatically** (at start-up and every 4 hours).

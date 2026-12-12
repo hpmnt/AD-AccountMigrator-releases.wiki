@@ -2,6 +2,10 @@
 
 Newest first. Versions before 0.2.0 were internal test builds.
 
+## 0.2.1 - December 12
+- **License agreement**: AD Account Migrator is free software provided under its End User License Agreement, shown
+  when you install and in Settings > About, with the third-party notices. Both files are also in the installation folder.
+
 ## 0.2.0 - December 12
 First public release.
 - **Updates itself from GitHub** (hpmnt/AD-AccountMigrator-releases): it looks for a new version at start-up and every
