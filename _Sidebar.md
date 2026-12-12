@@ -5,6 +5,7 @@
 - [Choosing OUs](Choosing-OUs)
 - [Email addresses](Email-Addresses)
 - [Profile and home folders](Profile-and-Home-Folders)
+- [Account details](Account-Details)
 - [Settings](Settings)
 - [Safety, rights and reports](Safety-Rights-and-Reports)
 - [FAQ and troubleshooting](FAQ-and-Troubleshooting)

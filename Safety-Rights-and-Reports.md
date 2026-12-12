@@ -24,8 +24,9 @@ report this, Apply tries anyway, and AD's refusal shows on that user as **Failed
 |---|---|
 | Email addresses | `mail`, and `proxyAddresses` if that option is on |
 | Profile & home folders | `profilePath`, `homeDirectory`, `homeDrive`, plus the home folder and its permission entry on the file server |
+| Account details | Only the ticked fields (see [Account details](Account-Details#the-fields)) |
 
-Nothing else is changed, and nothing is ever deleted.
+Nothing else is changed. Nothing is deleted, except a field you tick with **Clear** on the Account details page.
 
 ## Reports
 

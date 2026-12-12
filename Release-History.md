@@ -2,6 +2,17 @@
 
 Newest first. Versions before 0.2.0 were internal test builds.
 
+## 0.3.0 - December 12
+- **New page: Account details.** Set the fields on the General, Address, Telephones and Organization tabs of ADUC for
+  many users at once: first and last name, initials, display name, description, office, telephone, web page, street,
+  P.O. box, city, state, zip, country/region, home phone, pager, mobile, fax, IP phone, notes, job title, department,
+  company and manager.
+  - For each field choose **Set to**, **Fill in if empty** or **Clear**.
+  - Values can use %username%, %firstname%, %lastname% and %initials% (e.g. a description "%firstname% %lastname%").
+  - Country/region is written the way ADUC writes it (c, co and countryCode). Manager is picked from the users read.
+  - The preview shows each change as now → new. Values AD wouldn't accept (too long) and fields the signed-in
+    account can't change are caught before Apply.
+
 ## 0.2.1 - December 12
 - **License agreement**: AD Account Migrator is free software provided under its End User License Agreement, shown
   when you install and in Settings > About, with the third-party notices. Both files are also in the installation folder.
