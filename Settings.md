@@ -19,6 +19,7 @@ Settings are saved in `%APPDATA%\AD Account Migrator\settings.json` for your Win
 
 - **Reports folder**: default `Documents\AD Account Migrator\Reports`.
 - **Save a report after every Apply**.
+- **Also save each report as a CSV** (to open in Excel). See [Reports](Reports).
 
 ## About
 

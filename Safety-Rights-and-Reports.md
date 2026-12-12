@@ -30,9 +30,9 @@ Nothing else is changed. Nothing is deleted, except a field you tick with **Clea
 
 ## Reports
 
-After every Apply a CSV is saved in the reports folder (Settings › Reports). It lists each user, their OU, the old and
-new values, and the result or error. **Save preview CSV** in the toolbar saves the current preview without changing
-anything. **Reports** (bottom left) opens the folder.
+After every Apply a report is saved: who ran it, the settings used, and each user's old and new values and the result
+or error. **Save preview report** in the toolbar saves the current preview without changing anything. Open them with
+**Reports** (bottom left), and save one as a PDF or print it. See [Reports](Reports).
 
 ## Your data stays on your network
 

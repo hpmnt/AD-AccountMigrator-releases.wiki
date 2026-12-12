@@ -2,6 +2,16 @@
 
 Newest first. Versions before 0.2.0 were internal test builds.
 
+## 0.4.0 - December 12
+- **Reports in the app.** Click **Reports** (bottom left) to see every Apply, and every preview you save, newest first.
+  Each report shows who ran it and where, the result (updated / failed, or what would change), the settings used, and
+  every user's changes as before → after with the result or error. Search a report or show one status only.
+  - **Save as PDF** and **Print** give a formatted copy with page numbers, for a change ticket or a manager.
+  - **Show report** in the message after Apply opens the report just saved.
+  - Reports are still saved as CSV too (Settings › Reports can turn that off). Older CSV reports are listed and open
+    as a table.
+- "Save preview CSV" is now **Save preview report**, and saves only the users shown (OUs picked, search and filter).
+
 ## 0.3.0 - December 12
 - **New page: Account details.** Set the fields on the General, Address, Telephones and Organization tabs of ADUC for
   many users at once: first and last name, initials, display name, description, office, telephone, web page, street,

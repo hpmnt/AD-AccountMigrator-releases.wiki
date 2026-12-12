@@ -40,7 +40,7 @@ The confirmation lists the OUs, how many users and what will be written.
 
 ![Confirming Apply](images/confirm-apply.png)
 
-Afterwards each user shows **Updated** or **Failed** with the reason, and a CSV report is saved (see
-[Safety, rights and reports](Safety-Rights-and-Reports)). A failed user can be ticked again: fix the cause and apply again.
+Afterwards each user shows **Updated** or **Failed** with the reason, and a report is saved (see
+[Reports](Reports)). A failed user can be ticked again: fix the cause and apply again.
 
 ![After Apply](images/after-apply.png)

@@ -5,7 +5,7 @@
 AD Account Migrator sets email addresses, roaming profile paths, home folders, home drive letters and the General,
 Address, Telephones and Organization details for many Active Directory users at once, so you don't have to open every user in *Active Directory Users and Computers* (ADUC) by
 hand. Every change is shown as a preview first. Nothing is written until you tick the users and click **Apply**, and
-a CSV report records what was done.
+a report records what was done.
 
 **[⬇ Download the latest version](https://github.com/hpmnt/AD-AccountMigrator-releases/releases/latest)**
 
@@ -36,6 +36,7 @@ a CSV report records what was done.
 - [Profile and home folders](Profile-and-Home-Folders)
 - [Account details](Account-Details)
 - [Settings](Settings)
+- [Reports](Reports)
 - [Safety, rights and reports](Safety-Rights-and-Reports)
 - [FAQ and troubleshooting](FAQ-and-Troubleshooting)
 - [Release history](Release-History)

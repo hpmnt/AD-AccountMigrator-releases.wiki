@@ -72,4 +72,4 @@ The confirmation lists each field, how many users it changes and what it's set t
 
 ![Confirming Apply](images/details-confirm.png)
 
-The CSV report has a **Changes** column with every field's old and new value.
+The [report](Reports) shows every field's old and new value for each user.

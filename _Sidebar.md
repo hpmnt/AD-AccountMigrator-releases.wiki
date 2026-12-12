@@ -7,6 +7,7 @@
 - [Profile and home folders](Profile-and-Home-Folders)
 - [Account details](Account-Details)
 - [Settings](Settings)
+- [Reports](Reports)
 - [Safety, rights and reports](Safety-Rights-and-Reports)
 - [FAQ and troubleshooting](FAQ-and-Troubleshooting)
 - [Release history](Release-History)
